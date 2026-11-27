@@ -127,3 +127,19 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - Added `operations/website-mini-audit-template.md` for use only when a prospect agrees to receive a review.
 - The template limits free work to three evidence-based observations, with a clear boundary between a no-cost mini-review and paid implementation.
 - Any paid work must have written scope, deliverables, exclusions, timeline, revision limit, and 50% deposit agreed before starting. Client-funded domain, hosting, and third-party costs remain separate.
+
+
+## 2026-11-27 — Second outreach batch sent
+
+- Owner explicitly approved sending the second batch.
+- Sent four personalized, permission-based emails:
+  - British School of Kampala — info@bskampala.com
+  - Bilal School — headteacher@bilalschool.org
+  - Ubebe Schools — info@ubebeschools.com
+  - Yudesi Schools — info@yudesischools.ug
+- All four messages were verified in Gmail Sent with the intended recipient and subject. This confirms sending, not final delivery, reading, or a reply.
+- The live Excel Prospects sheet was updated for P-001, P-003, P-005 and P-006 to `Email Sent`, first contact date 2026-11-27, and follow-up date 2026-12-01.
+- Saved local tracker version: `operations/versions/Agency_Business_Tracker_2026-11-27-v4.xlsx`. The working tracker was saved in place. Live customer/financial workbook remains excluded from public Git.
+- Added safe change record: `operations/tracker-update-2026-11-27-v4.md`.
+- Follow-up on 2026-12-01 only if no response, decline or opt-out; owner approval is still required before sending follow-ups.
+- No client, sale, or revenue is confirmed yet.
