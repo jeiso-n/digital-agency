@@ -163,3 +163,14 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - Nourah Scents and Glamour and Pamela Besigye Catering remain unqualified pending confirmation of activity and a real ordering/menu gap. Stacie Snack Mastery was excluded from the no-website segment because the Rotary-O result shows a Website button. Bubbly Blush was excluded because the exact business could not be reliably corroborated.
 - Created `sales/qualified-prospects-2026-11-27.md` with evidence, confidence levels, hold list, and two personalized enquiry drafts for Aura and Mima.
 - **Nothing was sent.** These drafts require explicit owner approval. No client or revenue is confirmed.
+
+
+## 2026-11-28 — Prospect research and inbox check
+- Confirmed the remote workstation is online and resumed operations without requiring a further user prompt.
+- Checked recent Gmail inbox activity. No prospect/customer reply was identified.
+- Confirmed the Amden Limited campaign email permanently failed with 550 5.1.1 (address not found). No resend planned without an independently verified address.
+- Noted an unrelated temporary delivery delay for an email to info@lakisoft.com; it is not part of the agency campaign.
+- Researched additional Kampala event-service providers. Added Lush256 Events. Ushers as a low-to-medium candidate pending social/contact verification; DMS Ushering and Events remains on hold. Excluded A-Classic Events from website prospecting because its official website already has service information and contact/enquiry details. Other directory-only candidates remain on hold.
+- Added detailed evidence and caveats to sales/prospect-qualification-update-2026-11-28.md.
+- No external messages were sent, no prospect has been contacted from this new research, and no client or revenue is confirmed.
+- Next operational step: verify active contact channels and real needs for the strongest candidates, then prepare only a few personalized enquiries. Sending still requires explicit owner approval.
