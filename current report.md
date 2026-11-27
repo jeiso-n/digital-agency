@@ -1,7 +1,7 @@
 # Digital Agency — Current Report
 
 **Last updated:** 2026-11-27  
-**Status:** Sales pipeline prepared; 18 prospects in Excel; first personalized outreach drafts ready for owner approval
+**Status:** First four prospect emails sent; 18 prospects tracked; follow-up plan and next-batch qualification underway
 
 ## Business objective
 
@@ -34,11 +34,12 @@ These are test prices, not validated market rates. Quote only after confirming n
 ## Local Excel business tracker
 
 - Workbook: `operations\Agency_Business_Tracker.xlsx`
-- Sheets: Dashboard, Prospects, Clients, Sales, Expenses, Monthly Reports.
+- Sheets: Dashboard, Prospects, Clients, Sales, Expenses, Monthly Reports, Follow-up Plan.
 - Dashboard and calculated columns were checked in Microsoft Excel.
-- **18 researched prospects have been imported and verified in the open Excel workbook:** 10 schools and 8 construction businesses.
+- **18 researched prospects are tracked in the Excel workbook:** 10 schools and 8 construction businesses.
 - Prospects include public websites, publicly listed business contact channels, location, qualification angle, priority, status and source links in Notes.
-- Qualification angles are questions to investigate, not claims that a business's website is broken. No prospect has been contacted.
+- Four prospects were contacted by individually addressed introductory email on 2026-11-27. The remaining 14 are not contacted. Qualification angles are questions to investigate, not claims that a business's website is broken.
+- Added a `Follow-up Plan` worksheet with reminders targeted for 2026-12-01 and 2026-12-04, subject to checking replies first.
 - Workbook is deliberately excluded from Git because it will contain customer and financial records.
 
 ## Sales and delivery assets
@@ -46,7 +47,7 @@ These are test prices, not validated market rates. Quote only after confirming n
 - `services\service-packages.md` — initial package scopes, test prices, exclusions and commercial terms.
 - `templates\proposal-template.md` — reusable fixed-scope proposal.
 - `sales\outreach-drafts.md` — general school/construction outreach, phone opening and follow-up.
-- `sales\first-four-personalized-drafts.md` — personalized drafts for Namirembe Parents' School, Kampala City Grammar School, Amden Limited and Rigor Phased Builders Ltd. Drafts only; nothing has been sent.
+- `sales\first-four-personalized-drafts.md` — the personalized introductory emails sent to Namirembe Parents' School, Kampala City Grammar School, Amden Limited and Rigor Phased Builders Ltd on 2026-11-27.
 - `operations\first-client-delivery-checklist.md` — pre-quote, start-work and handover checklist.
 - `operations\create_tracker.ps1` — workbook generator.
 
@@ -71,26 +72,26 @@ Other researched prospects remain in the Excel tracker. Public contact informati
 
 ## Immediate next actions
 
-1. Manually qualify the first four prospects and identify one specific, observable improvement opportunity per business.
-2. Obtain owner approval for the exact recipient and message, then send individually.
-3. Track replies and follow-ups in Excel. Aim to secure a small paid repair/refresh first, then expand.
-4. Confirm the owner's preferred receiving method only when an invoice is ready; never request payment credentials.
+1. Check Gmail for replies before each planned follow-up; do not send if a prospect has replied or declined.
+2. Qualify the next four untouched prospects and prepare specific, truthful outreach drafts for owner approval.
+3. For interested prospects, perform a brief evidence-based website review and offer a tightly scoped paid improvement.
+4. Secure an agreed deposit before custom work; record actual receipts and costs in the local tracker.
 
 ## Current blockers / unknowns
 
 - Commercial agency name and public brand identity are not finalized.
 - Exact payment methods are not documented.
-- No prospects have been contacted and no paying clients have been verified.
-- No revenue has been recorded.
+- Four introductory emails sent on 2026-11-27; recipient replies and delivery status are not yet verified.
+- No paying clients have been verified and no revenue has been recorded.
 - Initial offer prices remain unvalidated test prices.
 
 ## Latest verified checkpoint — 2026-11-27
 
 - Local Excel tracker created, opened and populated with 18 prospects.
 - Initial service packages, proposal template, general outreach drafts, four personalized drafts and delivery checklist created.
-- No external messages sent and no spending incurred.
+- Four introductory emails were sent after owner approval; no spending incurred.
 - Git commits `26e14b3` and `2856407` created and successfully pushed to GitHub `origin/main`.
-- Working tree was clean after the push.
+- Latest outreach commit `148e461` is local and one commit ahead of `origin/main`; the attempted push failed during DNS resolution. Retry after connectivity returns.
 
 
 ## Outreach sent — 2026-11-27
