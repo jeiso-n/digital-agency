@@ -120,3 +120,10 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - **Sending status: NOT SENT.** User approval is required before any external outreach.
 - No new paying client or revenue has been confirmed.
 - Next action: continue qualifying new prospects and improving sales materials; seek explicit approval before sending either the second or third batch.
+
+
+## 2026-11-27 — First-response delivery aid
+
+- Added `operations/website-mini-audit-template.md` for use only when a prospect agrees to receive a review.
+- The template limits free work to three evidence-based observations, with a clear boundary between a no-cost mini-review and paid implementation.
+- Any paid work must have written scope, deliverables, exclusions, timeline, revision limit, and 50% deposit agreed before starting. Client-funded domain, hosting, and third-party costs remain separate.
