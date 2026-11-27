@@ -61,3 +61,12 @@ These are test prices, not validated market rates. Confirm scope, complexity and
 ## Checkpoint policy
 
 Update this report after meaningful operational changes. Commit verified milestones to Git. Never include secrets or sensitive financial/customer data in this repository.
+
+## Latest verified checkpoint — 2026-11-27
+
+- Initial workspace documentation created: `README.md`, `current report.md`, `.gitignore`.
+- Standard operating folders created and tracked with `.gitkeep` placeholders.
+- Initial Git commit created: `72b3184` (`chore: establish digital agency operating workspace`).
+- Commit successfully pushed to GitHub `origin/main`.
+- Local branch is tracking `origin/main`; working tree was clean immediately after push, before adding folder placeholders.
+- Next checkpoint should commit the tracked folder placeholders and any subsequent operational templates.
