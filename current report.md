@@ -1,7 +1,7 @@
 # Digital Agency — Current Report
 
 **Last updated:** 2026-11-27  
-**Status:** Sales preparation active; local tracker populated with first 18 prospects
+**Status:** Sales pipeline prepared; 18 prospects in Excel; first personalized outreach drafts ready for owner approval
 
 ## Business objective
 
@@ -36,30 +36,28 @@ These are test prices, not validated market rates. Quote only after confirming n
 - Workbook: `operations\Agency_Business_Tracker.xlsx`
 - Sheets: Dashboard, Prospects, Clients, Sales, Expenses, Monthly Reports.
 - Dashboard and calculated columns were checked in Microsoft Excel.
-- **18 researched prospects have now been added to the Prospects sheet:** 10 schools and 8 construction businesses.
-- Prospects include public websites, publicly listed business contact channels, location, a qualification angle, priority, status and source links in Notes.
-- The qualification angle is explicitly a question to investigate, not a claim that the business's website is broken. No prospect has been contacted.
+- **18 researched prospects have been imported and verified in the open Excel workbook:** 10 schools and 8 construction businesses.
+- Prospects include public websites, publicly listed business contact channels, location, qualification angle, priority, status and source links in Notes.
+- Qualification angles are questions to investigate, not claims that a business's website is broken. No prospect has been contacted.
 - Workbook is deliberately excluded from Git because it will contain customer and financial records.
 
-## Sales and delivery assets created
+## Sales and delivery assets
 
 - `services\service-packages.md` — initial package scopes, test prices, exclusions and commercial terms.
 - `templates\proposal-template.md` — reusable fixed-scope proposal.
-- `sales\outreach-drafts.md` — school and construction outreach drafts plus phone opening and follow-up. Drafts only; nothing has been sent.
+- `sales\outreach-drafts.md` — general school/construction outreach, phone opening and follow-up.
+- `sales\first-four-personalized-drafts.md` — personalized drafts for Namirembe Parents' School, Kampala City Grammar School, Amden Limited and Rigor Phased Builders Ltd. Drafts only; nothing has been sent.
 - `operations\first-client-delivery-checklist.md` — pre-quote, start-work and handover checklist.
 - `operations\create_tracker.ps1` — workbook generator.
-- `operations\populate_prospects.ps1`, `operations\import_prospects.ps1`, and `operations\prospects.tsv` — temporary prospect import utilities/data; remove after import.
 
-## Initial prospect focus
+## First prospects to qualify
 
-Priority candidates to qualify first:
-- Namirembe Parents' School — public school contact details and parent/admissions enquiry use case.
-- Kampala City Grammar School — public school contact details and local admissions/parent information use case.
-- Amden Limited — Kampala construction company with public website and contact channel.
-- Rigor Phased Builders Ltd — Kampala construction company with published phone/email and project quote flow.
-- Other researched prospects remain in the tracker for follow-up after the first batch.
+1. Namirembe Parents' School — published contact details; multiple campus information is a potential area to review.
+2. Kampala City Grammar School — published contact details; review parent information and enquiry path before suggesting work.
+3. Amden Limited — Kampala construction company with public website/contact details; review project presentation and enquiry path.
+4. Rigor Phased Builders Ltd — public website and contact details; review how its phased-building offer and next-step enquiry are communicated.
 
-Public contact details were gathered from the organizations' published websites/search-indexed pages. Verify the current recipient and contact channel before use. Do not send bulk messages.
+Other researched prospects remain in the Excel tracker. Public contact information was obtained from published business websites and directory/search results. Verify current recipients and channels before use.
 
 ## Safety and operating rules
 
@@ -73,11 +71,10 @@ Public contact details were gathered from the organizations' published websites/
 
 ## Immediate next actions
 
-1. Manually qualify the first 4–5 prospects and identify one specific, observable improvement opportunity per business.
-2. Prepare a short, personalized review and fixed-scope quote for the best-fit prospect.
-3. Obtain owner approval for the exact recipient and message before sending any outreach.
-4. Track replies and follow-ups in Excel. Aim to secure a small paid repair/refresh first, then expand.
-5. Confirm the owner's preferred receiving method only when an invoice is ready; never request payment credentials.
+1. Manually qualify the first four prospects and identify one specific, observable improvement opportunity per business.
+2. Obtain owner approval for the exact recipient and message, then send individually.
+3. Track replies and follow-ups in Excel. Aim to secure a small paid repair/refresh first, then expand.
+4. Confirm the owner's preferred receiving method only when an invoice is ready; never request payment credentials.
 
 ## Current blockers / unknowns
 
@@ -89,8 +86,8 @@ Public contact details were gathered from the organizations' published websites/
 
 ## Latest verified checkpoint — 2026-11-27
 
-- Local Excel tracker created and opened.
-- Verified 18 prospects imported into the open Excel workbook (10 schools, 8 construction businesses).
-- Initial service packages, proposal template, outreach drafts and delivery checklist created.
+- Local Excel tracker created, opened and populated with 18 prospects.
+- Initial service packages, proposal template, general outreach drafts, four personalized drafts and delivery checklist created.
 - No external messages sent and no spending incurred.
-- Local Git commit `26e14b3` created for tracker generator and report; GitHub push failed at the time because the computer could not resolve `github.com`. Retry push when connectivity is available.
+- Git commits `26e14b3` and `2856407` created and successfully pushed to GitHub `origin/main`.
+- Working tree was clean after the push.
