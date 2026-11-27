@@ -1,0 +1,25 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Customer and financial data
+private-data/
+customer-data/
+bank-statements/
+*.csv
+*.xlsx
+*.xls
+
+# Local/editor/runtime files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+dist/
+build/
