@@ -143,3 +143,13 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - Added safe change record: `operations/tracker-update-2026-11-27-v4.md`.
 - Follow-up on 2026-12-01 only if no response, decline or opt-out; owner approval is still required before sending follow-ups.
 - No client, sale, or revenue is confirmed yet.
+
+
+## 2026-11-27 — Prospecting strategy reset
+- Owner challenged the relevance of emailing businesses that already have websites. Strategy corrected: do not treat website ownership as a prospect qualification or assume a defect.
+- Paused the existing website-review-first approach for future prospecting. Existing outreach records remain intact; no further outreach or follow-up is authorized without explicit approval.
+- Researched preliminary small-business candidates from the Rotary-O public business directory. Several listings state "Website: Not provided"; this is a directory field, not proof that the business has no website elsewhere.
+- Created `sales/prospecting-reset-2026-11-27.md` with eight preliminary candidates, public contacts, possible offers to validate, caution notes and a verification workflow.
+- Candidate service angles include product/menu catalogues with WhatsApp ordering, event booking/quote pages, and portfolio pages with enquiry routes. These are hypotheses to validate with each owner, not claims that the businesses currently have problems.
+- No new messages were sent. No new client or revenue is confirmed.
+- Next: verify current web/social presence and actual needs, discard weak leads, prepare personalized drafts, and seek explicit owner approval before any sending.
