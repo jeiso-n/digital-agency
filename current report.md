@@ -174,3 +174,11 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - Added detailed evidence and caveats to sales/prospect-qualification-update-2026-11-28.md.
 - No external messages were sent, no prospect has been contacted from this new research, and no client or revenue is confirmed.
 - Next operational step: verify active contact channels and real needs for the strongest candidates, then prepare only a few personalized enquiries. Sending still requires explicit owner approval.
+
+## 2026-11-28 — Further prospect qualification
+- Continued searching Kampala event providers and reviewed their public web presence rather than treating absence from search as a defect.
+- Added Whista Inc as a low-to-medium candidate: its public profile lists several distinct business lines and a phone contact, but mixes business and personal text and its pinned post describes only some services. A unified services hub could be tested with the owner, subject to confirming current offers. No message sent.
+- Kept Dawn Agency, Ayra Ushers and Deluxe Ushering Agency on hold because current digital gaps or contact ownership could not be established reliably.
+- Explicitly excluded Bullion Events, Orchid Ushers, Events & Beyond UG, ViMA Events, Faceoff Exclusive Functions and Maurice Cakes & Events from generic website outreach because their active websites already provide substantial service/contact/enquiry or ordering information.
+- Updated sales/prospect-qualification-update-2026-11-28.md with the evidence, links, caveats and shortlist.
+- No external messages sent; no new client or revenue confirmed.
