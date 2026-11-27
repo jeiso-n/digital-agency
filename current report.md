@@ -153,3 +153,13 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - Candidate service angles include product/menu catalogues with WhatsApp ordering, event booking/quote pages, and portfolio pages with enquiry routes. These are hypotheses to validate with each owner, not claims that the businesses currently have problems.
 - No new messages were sent. No new client or revenue is confirmed.
 - Next: verify current web/social presence and actual needs, discard weak leads, prepare personalized drafts, and seek explicit owner approval before any sending.
+
+
+## 2026-11-27 — Prospect verification, second pass
+- Rechecked the Rotary-O directory and event-services marketplace profiles instead of assuming that "Website: Not provided" means no digital presence.
+- Confirmed Aura Ushering Services is listed in Kampala with public directory contact 0768611036 / auraushering@gmail.com. Its Venstela profile has a quote/contact route and a UGX 500,000 starting price, but currently displays no portfolio images and no reviews. This is a possible portfolio-page opportunity only if the owner wants an asset outside the marketplace.
+- Confirmed Mima Events and Corporate Ushers has a Venstela profile with a detailed service description and Contact/Get Quote actions, but no portfolio images or Venstela reviews shown. A Google business result lists Numak Tower, William Street, Kampala and +256 756 131049, with 5.0 from 6 reviews. This is a possible branded portfolio-page opportunity, not evidence of no online presence.
+- GuMMyz UsHeRs and CORPORATE USHERS UG also have Venstela profiles without portfolio images/reviews displayed, but no independent direct contact channel was verified; they are on hold.
+- Nourah Scents and Glamour and Pamela Besigye Catering remain unqualified pending confirmation of activity and a real ordering/menu gap. Stacie Snack Mastery was excluded from the no-website segment because the Rotary-O result shows a Website button. Bubbly Blush was excluded because the exact business could not be reliably corroborated.
+- Created `sales/qualified-prospects-2026-11-27.md` with evidence, confidence levels, hold list, and two personalized enquiry drafts for Aura and Mima.
+- **Nothing was sent.** These drafts require explicit owner approval. No client or revenue is confirmed.
