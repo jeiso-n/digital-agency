@@ -182,3 +182,11 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - Explicitly excluded Bullion Events, Orchid Ushers, Events & Beyond UG, ViMA Events, Faceoff Exclusive Functions and Maurice Cakes & Events from generic website outreach because their active websites already provide substantial service/contact/enquiry or ordering information.
 - Updated sales/prospect-qualification-update-2026-11-28.md with the evidence, links, caveats and shortlist.
 - No external messages sent; no new client or revenue confirmed.
+
+## 2026-11-28 — Prospecting beyond event companies
+- Checked Kampala photographers, caterers, furniture makers, salons, phone repairers, cleaning providers and mobile car-wash businesses against public listings and active websites.
+- Excluded businesses with established digital journeys, including SAS Best Foods, Rosewood Furniture, Table Affairs, RideClean, Tinya Mobile Cleaners, Rocket Car Wash and Zabbucare. Their current online presence already covers core service/product information and enquiry or booking routes.
+- Other local businesses surfaced, but this pass did not establish both a specific commercial gap and a reliable owner contact. No new prospect was promoted to the qualified shortlist; avoiding weak leads is preferable to increasing volume.
+- Existing four candidates (Aura, Mima, Lush256 and Whista) remain NOT CONTACTED and require separate explicit approval before outreach.
+- No messages sent, no client or revenue confirmed, and no spending incurred.
+- Detailed evidence and links recorded in `sales/prospect-qualification-update-2026-11-28.md`.

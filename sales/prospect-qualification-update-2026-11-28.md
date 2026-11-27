@@ -88,3 +88,29 @@ If that is something you would consider, I can first understand which services a
 
 Regards,
 Jeison
+
+
+## 2026-11-28 — Prospecting beyond event companies
+
+### Research scope
+Reviewed Kampala photographers, catering businesses, furniture makers, salons, phone repair shops, cleaning providers and mobile car-wash services. Checked local business listings alongside public websites/search results. A strong review score or a missing directory link is not, by itself, a reason to sell a website.
+
+### Businesses excluded after checking their current digital presence
+- **SAS Best Foods Catering Services** — https://sasbestfoods.com/en/ has service categories, menu packages with per-person prices, team information, testimonials and a quotation CTA. No generic website pitch.
+- **Rosewood Furniture** — https://rosewood.store/ has a project portfolio, product/project categories and contact form. No generic website pitch.
+- **Table Affairs** — https://tableaffairs.ug/ has a substantial online shop, visible product pricing, catalogue links, cart and WhatsApp ordering information. No generic website pitch.
+- **RideClean** — https://rideclean.net/ has service packages and prices, online booking, WhatsApp guest booking, service area, before/after gallery and shop. No generic website pitch.
+- **Tinya Mobile Cleaners** — https://tinyamobilecleaners.com/ has service pricing, booking flow, coverage map, FAQs and contact options. No generic website pitch.
+- **Rocket Car Wash** — https://www.rocketcardetail.com/ has a service catalogue, contact details and mobile detailing information. No specific paid gap established.
+- **Zabbucare** — https://zabbucare.com/ has repair service descriptions, tracking entry point and phone/WhatsApp contacts. No specific paid gap established.
+- **Fixlab Uganda, iPhone Doctor Uganda, RAC Gadgets, Carlcare and other phone repair listings** — strong review signals and/or identifiable service profiles were found, but this pass did not establish a concrete, owner-verifiable digital problem and reliable direct contact. Do not pitch based on review count alone.
+- **Cleaning providers including Blossom City, Muddy Cleaning, Kweeza, Caliber, Mavek and 7Star** — public listings and/or service websites surfaced. No sufficiently specific gap plus verified owner contact was established in this pass.
+
+### Candidate quality decision
+- No new prospect met the current qualification threshold in this research pass.
+- Do not add a weak lead to the active shortlist just to increase its size.
+- Existing candidates remain unchanged: Aura Ushers, Mima Events, Lush256 Events and Whista Inc. All remain NOT CONTACTED; drafts/ideas only and require separate explicit approval before any call, email, WhatsApp or SMS.
+- No messages sent, no free demos offered, no client/revenue confirmed, and no spending incurred.
+
+### Next research direction
+Continue with owner-operated trades and specialist services where a visible gap can be demonstrated (for example, quote requests, repair status communication, product/service selection or portfolio proof). Verify the actual site/social profile and current contact before qualifying anyone. Prefer a small paid workflow improvement over a generic website rebuild.
