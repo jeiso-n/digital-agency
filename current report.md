@@ -91,3 +91,17 @@ Other researched prospects remain in the Excel tracker. Public contact informati
 - No external messages sent and no spending incurred.
 - Git commits `26e14b3` and `2856407` created and successfully pushed to GitHub `origin/main`.
 - Working tree was clean after the push.
+
+
+## Outreach sent — 2026-11-27
+
+Four individually addressed introductory emails were sent from the connected Gmail account after owner approval:
+
+- Namirembe Parents' School — info@namirembeparents.co.ug — subject: A short website review for Namirembe Parents' School — Gmail message ID: 1a21ea74c304f3b4.
+- Kampala City Grammar School — kampalacitygrammar@outlook.com — subject: Website information and parent enquiries — Gmail message ID: 1a21ea756d31aec6.
+- Amden Limited — amdenlimited@gmail.com — subject: A short website review for Amden Limited — Gmail message ID: 1a21ea75f2a7ca39.
+- Rigor Phased Builders Ltd — rigorbuilders@gmail.com — subject: Helping potential clients understand your phased building offer — Gmail message ID: 1a21ea767f81171a.
+
+These were permission-based introductions offering a no-charge, no-obligation short review; they did not claim any verified website defects or promise business outcomes. Gmail accepted all four send requests. Inbox delivery/read status and recipient responses are not yet verified. Do not send follow-ups until an appropriate interval has passed and replies are checked.
+
+**Tracker update pending:** The workbook is currently open and locked by Excel, so the file editor could not write status/date cells. Update the four prospect rows to Email Sent with first contact date 2026-11-27 using the already-open Excel instance.
