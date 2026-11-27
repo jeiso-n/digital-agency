@@ -38,8 +38,9 @@ These are test prices, not validated market rates. Quote only after confirming n
 - Dashboard and calculated columns were checked in Microsoft Excel.
 - **18 researched prospects are tracked in the Excel workbook:** 10 schools and 8 construction businesses.
 - Prospects include public websites, publicly listed business contact channels, location, qualification angle, priority, status and source links in Notes.
-- Four prospects were contacted by individually addressed introductory email on 2026-11-27. The remaining 14 are not contacted. Qualification angles are questions to investigate, not claims that a business's website is broken.
+- Four prospects were emailed on 2026-11-27. Gmail confirmed one permanent bounce for Amden Limited (`amdenlimited@gmail.com`, 550 5.1.1 address not found); tracker status is `Bounced - verify contact`. The other three threads have no replies as of the latest inbox check. Remaining 14 prospects are not contacted.
 - Added a `Follow-up Plan` worksheet with reminders targeted for 2026-12-01 and 2026-12-04, subject to checking replies first.
+- Version 3 records the Amden bounce and is saved locally at `operations\versions\Agency_Business_Tracker_2026-11-27-v3.xlsx`.
 - Workbook is deliberately excluded from Git because it will contain customer and financial records. A local versioned copy is kept under `operations\versions\`; the live working file is replaced only after the new copy is verified.
 - Version 2 adds the `Follow-up Plan` sheet. Change log: `operations\tracker-update-2026-11-27-v2.md`.
 
@@ -49,6 +50,7 @@ These are test prices, not validated market rates. Quote only after confirming n
 - `templates\proposal-template.md` — reusable fixed-scope proposal.
 - `sales\outreach-drafts.md` — general school/construction outreach, phone opening and follow-up.
 - `sales\first-four-personalized-drafts.md` — the personalized introductory emails sent to Namirembe Parents' School, Kampala City Grammar School, Amden Limited and Rigor Phased Builders Ltd on 2026-11-27.
+- `sales\second-batch-personalized-drafts.md` — four new personalized drafts for British School of Kampala, Bilal School, Ubebe Schools and Yudesi Schools. Drafts only; owner approval required before sending.
 - `operations\first-client-delivery-checklist.md` — pre-quote, start-work and handover checklist.
 - `operations\create_tracker.ps1` — workbook generator.
 
@@ -82,7 +84,8 @@ Other researched prospects remain in the Excel tracker. Public contact informati
 
 - Commercial agency name and public brand identity are not finalized.
 - Exact payment methods are not documented.
-- Four introductory emails sent on 2026-11-27; recipient replies and delivery status are not yet verified.
+- Four introductory emails sent on 2026-11-27; one was confirmed permanently undeliverable (Amden), while three have no replies in the latest inbox check.
+- Second-batch outreach drafts prepared for four additional schools; not sent pending owner approval.
 - No paying clients have been verified and no revenue has been recorded.
 - Initial offer prices remain unvalidated test prices.
 
