@@ -1,83 +1,96 @@
 # Digital Agency — Current Report
 
 **Last updated:** 2026-11-27  
-**Status:** Operating workspace established; local Excel tracker created; sales preparation next
+**Status:** Sales preparation active; local tracker populated with first 18 prospects
 
 ## Business objective
 
-Build a zero-starting-capital digital services operation that can generate paid client work quickly and develop recurring revenue. The owner's stated monthly survival requirement is UGX 500,000–1,000,000. Income is urgently needed. Owner involvement should be limited mainly to initial setup, essential approvals, client meetings when required and handling payments.
+Build a zero-starting-capital digital services operation that can generate paid client work quickly and develop recurring revenue. The owner's stated monthly survival requirement is UGX 500,000–1,000,000. Income is urgently needed. Owner involvement should be limited mainly to essential approvals, client meetings when required and handling payments.
 
-## Agreed initial offer
+## Operating strategy
 
-- Website repair / small improvements: proposed from UGX 100,000
-- One-page business website: proposed from UGX 250,000
-- Standard business website: proposed from UGX 500,000
-- Social media content package: proposed from UGX 150,000
-- Website maintenance: proposed from UGX 100,000/month
+Start with a service-first digital agency. Prioritize small, clearly scoped website improvements and one-page websites for private schools and construction businesses in Kampala. Seek deposits before custom work. Do not spend money to acquire customers.
 
-These are test prices, not validated market rates. Confirm scope, complexity and delivery costs before quoting. Use a deposit (target 50%) for custom work and collect the balance before final handover.
+## Initial service packages
+
+- Website repair sprint: from UGX 100,000
+- One-page business website: from UGX 250,000
+- Standard business website (up to five pages): from UGX 500,000
+- Social media content starter (up to eight static posts): from UGX 150,000
+- Website care: from UGX 100,000/month
+
+These are test prices, not validated market rates. Quote only after confirming need, scope, complexity and delivery cost. Scope, exclusions, revision limit and timeline must be written down before acceptance. Target 50% deposit before work begins; balance before final handover. Clients pay third-party costs directly or in advance.
 
 ## Verified environment
 
 - Local folder: `D:\Projects\digital-agency`
 - GitHub repository: `https://github.com/jeiso-n/digital-agency`
-- Repository visibility: public
-- Default branch: `main`
-- Remote Desktop Commander device: `DESKTOP-BBLPV4L`, online during setup
+- Repository visibility: public; default branch `main`
+- Remote Desktop Commander device: `DESKTOP-BBLPV4L`
 - Windows PowerShell, Git and Microsoft Excel are available.
-- User reports that Netlify deployment access, business email and payment method are set up. Their exact URLs, payment rails and access details have not yet been independently verified.
-- A Google Sheets link was supplied, but direct Google Drive access is disabled by the workspace administrator. The workflow has therefore moved to a local Excel workbook.
+- User reports Netlify access, business email and payment method are set up. Exact payment rails are not yet documented.
+- Direct Google Drive access is disabled by the workspace administrator; local Excel is the operating tracker.
 
-## Workspace folders
+## Local Excel business tracker
 
-`sales/`, `sales/prospects/`, `sales/proposals/`, `clients/`, `services/`, `operations/`, `finance/`, `reports/`, `templates/`, `assets/`.
+- Workbook: `operations\Agency_Business_Tracker.xlsx`
+- Sheets: Dashboard, Prospects, Clients, Sales, Expenses, Monthly Reports.
+- Dashboard and calculated columns were checked in Microsoft Excel.
+- **18 researched prospects have now been added to the Prospects sheet:** 10 schools and 8 construction businesses.
+- Prospects include public websites, publicly listed business contact channels, location, a qualification angle, priority, status and source links in Notes.
+- The qualification angle is explicitly a question to investigate, not a claim that the business's website is broken. No prospect has been contacted.
+- Workbook is deliberately excluded from Git because it will contain customer and financial records.
 
-## Business tracker — local Excel
+## Sales and delivery assets created
 
-- Workbook created: `operations\Agency_Business_Tracker.xlsx`
-- Generator script: `operations\create_tracker.ps1`
-- Sheets verified: Dashboard, Prospects, Clients, Sales, Expenses, Monthly Reports.
-- Dashboard formulas and calculated columns were checked in Microsoft Excel; empty tracker currently correctly reports zero prospects.
-- The workbook is intentionally excluded from Git because it will eventually contain customer and financial records. Keep the live workbook on the user's computer and do not commit it.
-- The generator script is safe to track; it contains no customer records or credentials.
-- The supplied Google Sheet is not being used as the source of truth unless direct access becomes available later. The local Excel workbook is the current operating tracker.
+- `services\service-packages.md` — initial package scopes, test prices, exclusions and commercial terms.
+- `templates\proposal-template.md` — reusable fixed-scope proposal.
+- `sales\outreach-drafts.md` — school and construction outreach drafts plus phone opening and follow-up. Drafts only; nothing has been sent.
+- `operations\first-client-delivery-checklist.md` — pre-quote, start-work and handover checklist.
+- `operations\create_tracker.ps1` — workbook generator.
+- `operations\populate_prospects.ps1`, `operations\import_prospects.ps1`, and `operations\prospects.tsv` — temporary prospect import utilities/data; remove after import.
+
+## Initial prospect focus
+
+Priority candidates to qualify first:
+- Namirembe Parents' School — public school contact details and parent/admissions enquiry use case.
+- Kampala City Grammar School — public school contact details and local admissions/parent information use case.
+- Amden Limited — Kampala construction company with public website and contact channel.
+- Rigor Phased Builders Ltd — Kampala construction company with published phone/email and project quote flow.
+- Other researched prospects remain in the tracker for follow-up after the first batch.
+
+Public contact details were gathered from the organizations' published websites/search-indexed pages. Verify the current recipient and contact channel before use. Do not send bulk messages.
 
 ## Safety and operating rules
 
 - Do not request or store bank passwords, PINs, OTPs, card details or recovery codes.
-- Never commit API keys, passwords, client credentials, private customer data or bank statements.
-- No paid subscriptions, ads, domain purchases, hosting purchases or other speculative spending without explicit owner approval and a funded customer requirement.
+- Never commit API keys, passwords, client credentials, private customer data, or the live workbook.
+- No paid subscriptions, ads, domains, hosting or speculative spending without explicit owner approval and available customer funds.
 - Obtain owner approval before external outreach is sent, a contract is accepted, a purchase is made, or money is moved.
-- Do not claim a client, payment, deployment or result exists until verified.
-- Use public business contact details; do not collect unnecessary personal information.
-- Record actual payments in the Sales sheet; quotations are not revenue.
+- Do not claim a client, payment, deployment, defect or result exists until verified.
+- Use public business contact details and stop if a business declines further contact.
+- Record actual payments in Sales; quotations are not revenue.
 
 ## Immediate next actions
 
-1. Finalize exact deliverables, exclusions, revision limits and turnaround times for each service.
-2. Prepare a reusable quotation/proposal, customer intake brief and delivery checklist.
-3. Research and qualify the first 50 relevant Ugandan prospects, prioritizing private schools and construction companies.
-4. Draft personalized outreach for owner review; do not send anything without approval.
-5. Confirm which payment methods the owner can receive (for example, mobile money or bank transfer); never request credentials.
-6. Build a minimal agency landing page only after confirming the public-facing agency name and contact details.
+1. Manually qualify the first 4–5 prospects and identify one specific, observable improvement opportunity per business.
+2. Prepare a short, personalized review and fixed-scope quote for the best-fit prospect.
+3. Obtain owner approval for the exact recipient and message before sending any outreach.
+4. Track replies and follow-ups in Excel. Aim to secure a small paid repair/refresh first, then expand.
+5. Confirm the owner's preferred receiving method only when an invoice is ready; never request payment credentials.
 
 ## Current blockers / unknowns
 
 - Commercial agency name and public brand identity are not finalized.
-- Exact payment methods and business receiving details are not documented.
-- No prospects or paying clients have been verified yet.
-- No revenue has been recorded yet.
+- Exact payment methods are not documented.
+- No prospects have been contacted and no paying clients have been verified.
+- No revenue has been recorded.
 - Initial offer prices remain unvalidated test prices.
-
-## Checkpoint policy
-
-Update this report after meaningful operational changes. Commit verified milestones to Git. Never include secrets or sensitive financial/customer data in this repository.
 
 ## Latest verified checkpoint — 2026-11-27
 
-- Initial workspace documentation created: `README.md`, `current report.md`, `.gitignore`.
-- Standard operating folders created and tracked with `.gitkeep` placeholders.
-- Initial commits created and pushed: `72b3184` and `375de33`.
-- Created and verified the local Excel business tracker with six operating sheets.
-- Verified dashboard and calculated-column formulas in Microsoft Excel.
-- Live workbook is intentionally Git-ignored; generator script and this report are suitable for the next Git checkpoint.
+- Local Excel tracker created and opened.
+- Verified 18 prospects imported into the open Excel workbook (10 schools, 8 construction businesses).
+- Initial service packages, proposal template, outreach drafts and delivery checklist created.
+- No external messages sent and no spending incurred.
+- Local Git commit `26e14b3` created for tracker generator and report; GitHub push failed at the time because the computer could not resolve `github.com`. Retry push when connectivity is available.
