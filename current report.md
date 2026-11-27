@@ -110,3 +110,13 @@ Four individually addressed introductory emails were sent from the connected Gma
 These were permission-based introductions offering a no-charge, no-obligation short review; they did not claim any verified website defects or promise business outcomes. Gmail accepted all four send requests. Inbox delivery/read status and recipient responses are not yet verified. Do not send follow-ups until an appropriate interval has passed and replies are checked.
 
 **Tracker update pending:** The workbook is currently open and locked by Excel, so the file editor could not write status/date cells. Update the four prospect rows to Email Sent with first contact date 2026-11-27 using the already-open Excel instance.
+
+
+## 2026-11-27 — Third prospect batch prepared
+
+- Researched the four remaining school prospects already in the 18-prospect pipeline: Kampala Academy, King Fahad Islamic Schools, Kings Nursery & Primary Schools, and Greenhill Academy.
+- Prepared personalized, permission-based email drafts in `sales/third-batch-personalized-drafts.md`.
+- Public contact details and website pathways were checked against each school's public website. Greenhill has campus-specific email addresses; confirm the appropriate campus recipient before sending. King Fahad lists separate primary and institute addresses; the prepared draft targets the primary-school contact.
+- **Sending status: NOT SENT.** User approval is required before any external outreach.
+- No new paying client or revenue has been confirmed.
+- Next action: continue qualifying new prospects and improving sales materials; seek explicit approval before sending either the second or third batch.
