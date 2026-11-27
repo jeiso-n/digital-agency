@@ -40,7 +40,8 @@ These are test prices, not validated market rates. Quote only after confirming n
 - Prospects include public websites, publicly listed business contact channels, location, qualification angle, priority, status and source links in Notes.
 - Four prospects were contacted by individually addressed introductory email on 2026-11-27. The remaining 14 are not contacted. Qualification angles are questions to investigate, not claims that a business's website is broken.
 - Added a `Follow-up Plan` worksheet with reminders targeted for 2026-12-01 and 2026-12-04, subject to checking replies first.
-- Workbook is deliberately excluded from Git because it will contain customer and financial records.
+- Workbook is deliberately excluded from Git because it will contain customer and financial records. A local versioned copy is kept under `operations\versions\`; the live working file is replaced only after the new copy is verified.
+- Version 2 adds the `Follow-up Plan` sheet. Change log: `operations\tracker-update-2026-11-27-v2.md`.
 
 ## Sales and delivery assets
 
@@ -91,7 +92,7 @@ Other researched prospects remain in the Excel tracker. Public contact informati
 - Initial service packages, proposal template, general outreach drafts, four personalized drafts and delivery checklist created.
 - Four introductory emails were sent after owner approval; no spending incurred.
 - Git commits `26e14b3` and `2856407` created and successfully pushed to GitHub `origin/main`.
-- Latest outreach commit `148e461` is local and one commit ahead of `origin/main`; the attempted push failed during DNS resolution. Retry after connectivity returns.
+- Latest verified commit `560702b` (`sales: add prospect follow-up plan and tracker update`) and the earlier outreach commit were pushed successfully to GitHub `origin/main`; working tree was clean at the last check.
 
 
 ## Outreach sent — 2026-11-27
