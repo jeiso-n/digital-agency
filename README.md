@@ -1,40 +1,35 @@
-# Digital Agency
+# Digital Products Storefront
 
-An AI-assisted digital services agency focused on helping small and growing businesses establish and improve their online presence.
+This repository tracks the setup and operation of a zero-startup-cost digital-products business.
 
-## Initial business model
+## Pinned business model
 
-We begin with services that can be delivered with existing skills and free-tier tools:
+Sell downloadable spreadsheet and productivity templates globally through Payhip, with Flutterwave as the intended Uganda-compatible payment processor after account verification.
 
-1. Website fixes and improvements
-2. One-page and standard business websites
-3. Social media content packages
-4. Website maintenance and support
+## First product
 
-The initial target market is small businesses in Kampala and nearby areas, prioritizing private schools and construction companies.
+**Small Business Finance Tracker** — an Excel workbook for small businesses to record income and expenses, review profit, and track monthly performance.
 
-## Operating principles
+The first product bundle contains:
+- Excel workbook
+- Buyer quick-start PDF
+- Product README
 
-- Start with UGX 0 in speculative spending.
-- Get paid deposits before starting custom client work.
-- Have clients pay third-party domain, hosting, advertising and other pass-through costs directly or in advance.
-- Never promise results, delivery dates or capabilities that have not been verified.
-- Keep client credentials and personal data out of Git.
-- Obtain approval before sending external messages, making purchases or issuing refunds.
-- Track every lead, proposal, sale, expense and payment.
-- Test every deliverable before handover.
+The product is an original template, not copied from another seller. It contains no fabricated financial records.
 
-## Workspace
+## Launch constraints
 
-- `sales/` — prospects and proposals
-- `clients/` — client briefs and delivery records
-- `services/` — service definitions, scope and pricing
-- `operations/` — procedures and checklists
-- `finance/` — budgets and financial procedures (never store banking credentials)
-- `reports/` — business performance reports
-- `templates/` — reusable proposals, briefs and handover documents
-- `assets/` — approved brand and marketing assets
+- Starting budget: UGX 0.
+- No paid ads, subscriptions, domain, hosting or paid AI APIs before revenue.
+- Confirm Payhip/Flutterwave compatibility, KYC, matching currency and successful payout before accepting public orders.
+- No guaranteed revenue claims.
+- Owner approval is required for financial account changes, purchases, refunds and contracts.
 
-## Current priorities
+## Operations
 
-See [current report.md](current%20report.md) for verified setup status and the next actions.
+See:
+- [Current report](current%20report.md)
+- [Business setup and launch checklist](business/launch-checklist.md)
+- [First product listing draft](business/product-listing.md)
+
+Historical digital-agency records and existing client commitments must be preserved and reviewed separately; they are not the new primary business model.
