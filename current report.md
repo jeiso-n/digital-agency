@@ -275,3 +275,15 @@ Remote Desktop Commander last reported the owner's computer `DESKTOP-BBLPV4` as 
 - Product workbook, PDF and ZIP are excluded from Git because this is intended to be a paid download. Non-sensitive source script and product documentation are versioned.
 - Storefront is not yet live. Payment account/KYC, store currency, checkout, payout and final brand name remain unverified. No sale or revenue is claimed.
 - Next: reconcile the latest GitHub documentation, check Payhip/Flutterwave settings, research brand availability, prepare genuine screenshots and complete the launch gate before publishing.
+
+## 2026-11-28 — Product v1.0.2 and payment route research
+
+- Improved the finance tracker to include a profit-margin KPI and annual totals on the Monthly Summary sheet.
+- Re-ran desktop Excel QA: dropdown formulas were correct; temporary test income of 150,000 and expenses of 50,000 produced profit 100,000, margin 66.7%, transaction count 2, matching November totals and annual totals. All test rows were cleared after verification.
+- Rebuilt buyer ZIP as `products/Small_Business_Finance_Tracker_v1.0.2.zip`. It contains only the workbook, Quick Start PDF and buyer README; the internal listing draft is excluded.
+- Updated `business/launch-checklist.md`, `business/product-listing.md` and added `business/payment-provider-review.md`.
+- Preliminary brand screen: `BizSheetly` has no obvious indexed business/brand match in the searches performed; `bizsheetly.com` was available at USD 12.08 at the time of the Namecheap check. Do not purchase while the budget is UGX 0. Formal Uganda business-name/trademark clearance has not been completed; use only as a provisional brand.
+- Payment research found the initial Payhip + Flutterwave plan is not yet verified because Payhip requires its store currency to match the Flutterwave account currency. PayPal Uganda may have send-only accounts; Gumroad relies on bank/PayPal payout and is not a safe assumption. Lemon Squeezy is closed to new signups and scheduled to stop processing in March 2027; Paystack does not currently serve Uganda.
+- Paddle is a possible global merchant-of-record candidate (5% + USD 0.50, USD 100 monthly payout threshold), but exact eligibility for this editable finance-tracker spreadsheet and USD wire payout to the owner's bank must be confirmed. Dodo Payments' policy has restrictions on financial tools, so it is not selected. Whop remains a backup only after confirming the Uganda payout method/currency and tax handling.
+- No payment provider has been selected or connected in this workspace; no storefront is live, no live payment or payout has been tested, and no revenue is recorded.
+- Next: identify the provider the owner previously marked as configured, then verify its KYC, currency and payout route before creating a duplicate account or coding the checkout. If the existing provider is Flutterwave, inspect the actual currency and Payhip compatibility; if incompatible, evaluate a custom Flutterwave checkout with secure delivery and tax review. If no working provider exists, request Paddle's written product eligibility confirmation and verify the bank wire route.

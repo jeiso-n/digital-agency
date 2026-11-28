@@ -64,7 +64,9 @@ try {
     $month.Cells.Item($r,3).Formula='=SUMIFS(Transactions!$F$2:$F$501,Transactions!$B$2:$B$501,"Expense",Transactions!$H$2:$H$501,A' + $r + ')'
     $month.Cells.Item($r,4).Formula='=B' + $r + '-C' + $r
   }
-  $month.Range('B2:D13').NumberFormat='#,##0.00;[Red]-#,##0.00'; $month.Columns('A:D').ColumnWidth=18
+  $month.Range('A14').Value2='Annual Total'
+  $month.Range('B14').Formula='=SUM(B2:B13)'; $month.Range('C14').Formula='=SUM(C2:C13)'; $month.Range('D14').Formula='=SUM(D2:D13)'
+  $month.Range('A14:D14').Font.Bold=$true; $month.Range('B2:D14').NumberFormat='#,##0.00;[Red]-#,##0.00'; $month.Columns('A:D').ColumnWidth=18
 
   $dash.Range('A1:F1').Merge() | Out-Null
   $dash.Range('A1').Value2='BUSINESS FINANCE DASHBOARD'
@@ -73,8 +75,9 @@ try {
   $dash.Range('A4').Value2='Total Income'; $dash.Range('B4').Formula='=SUMIFS(Transactions!F2:F501,Transactions!B2:B501,"Income")'
   $dash.Range('A5').Value2='Total Expenses'; $dash.Range('B5').Formula='=SUMIFS(Transactions!F2:F501,Transactions!B2:B501,"Expense")'
   $dash.Range('A6').Value2='Net Profit'; $dash.Range('B6').Formula='=B4-B5'
-  $dash.Range('A7').Value2='Transactions Recorded'; $dash.Range('B7').Formula='=COUNT(Transactions!A2:A501)'
-  $dash.Range('B4:B6').NumberFormat='#,##0.00;[Red]-#,##0.00'
+  $dash.Range('A7').Value2='Profit Margin'; $dash.Range('B7').Formula='=IFERROR(B6/B4,0)'
+  $dash.Range('A8').Value2='Transactions Recorded'; $dash.Range('B8').Formula='=COUNT(Transactions!A2:A501)'
+  $dash.Range('B4:B6').NumberFormat='#,##0.00;[Red]-#,##0.00'; $dash.Range('B7').NumberFormat='0.0%'
   $dash.Range('A9').Value2='Monthly performance'; $dash.Range('A9').Font.Bold=$true
   $chart = $dash.ChartObjects().Add(300,70,520,280).Chart
   $chart.SetSourceData($month.Range('A1:C13')); $chart.ChartType=51
