@@ -23,3 +23,8 @@ Thumbs.db
 node_modules/
 dist/
 build/
+
+# Paid digital product deliverables (keep local; never publish in the public repository)
+/products/**/*.xlsx
+/products/**/*.pdf
+/products/**/*.zip

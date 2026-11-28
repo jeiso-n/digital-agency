@@ -1,4 +1,4 @@
-# Digital Products Storefront
+﻿# Digital Products Storefront
 
 This repository tracks the setup and operation of a zero-startup-cost digital-products business.
 
@@ -8,7 +8,7 @@ Sell downloadable spreadsheet and productivity templates globally through Payhip
 
 ## First product
 
-**Small Business Finance Tracker** — an Excel workbook for small businesses to record income and expenses, review profit, and track monthly performance.
+**Small Business Finance Tracker** ΓÇö an Excel workbook for small businesses to record income and expenses, review profit, and track monthly performance.
 
 The first product bundle contains:
 - Excel workbook

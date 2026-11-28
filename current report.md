@@ -1,11 +1,11 @@
-# Digital Agency — Current Report
+﻿# Digital Agency ΓÇö Current Report
 
 **Last updated:** 2026-11-27  
 **Status:** First four prospect emails sent; 18 prospects tracked; follow-up plan and next-batch qualification underway
 
 ## Business objective
 
-Build a zero-starting-capital digital services operation that can generate paid client work quickly and develop recurring revenue. The owner's stated monthly survival requirement is UGX 500,000–1,000,000. Income is urgently needed. Owner involvement should be limited mainly to essential approvals, client meetings when required and handling payments.
+Build a zero-starting-capital digital services operation that can generate paid client work quickly and develop recurring revenue. The owner's stated monthly survival requirement is UGX 500,000ΓÇô1,000,000. Income is urgently needed. Owner involvement should be limited mainly to essential approvals, client meetings when required and handling payments.
 
 ## Operating strategy
 
@@ -46,20 +46,20 @@ These are test prices, not validated market rates. Quote only after confirming n
 
 ## Sales and delivery assets
 
-- `services\service-packages.md` — initial package scopes, test prices, exclusions and commercial terms.
-- `templates\proposal-template.md` — reusable fixed-scope proposal.
-- `sales\outreach-drafts.md` — general school/construction outreach, phone opening and follow-up.
-- `sales\first-four-personalized-drafts.md` — the personalized introductory emails sent to Namirembe Parents' School, Kampala City Grammar School, Amden Limited and Rigor Phased Builders Ltd on 2026-11-27.
-- `sales\second-batch-personalized-drafts.md` — four new personalized drafts for British School of Kampala, Bilal School, Ubebe Schools and Yudesi Schools. Drafts only; owner approval required before sending.
-- `operations\first-client-delivery-checklist.md` — pre-quote, start-work and handover checklist.
-- `operations\create_tracker.ps1` — workbook generator.
+- `services\service-packages.md` ΓÇö initial package scopes, test prices, exclusions and commercial terms.
+- `templates\proposal-template.md` ΓÇö reusable fixed-scope proposal.
+- `sales\outreach-drafts.md` ΓÇö general school/construction outreach, phone opening and follow-up.
+- `sales\first-four-personalized-drafts.md` ΓÇö the personalized introductory emails sent to Namirembe Parents' School, Kampala City Grammar School, Amden Limited and Rigor Phased Builders Ltd on 2026-11-27.
+- `sales\second-batch-personalized-drafts.md` ΓÇö four new personalized drafts for British School of Kampala, Bilal School, Ubebe Schools and Yudesi Schools. Drafts only; owner approval required before sending.
+- `operations\first-client-delivery-checklist.md` ΓÇö pre-quote, start-work and handover checklist.
+- `operations\create_tracker.ps1` ΓÇö workbook generator.
 
 ## First prospects to qualify
 
-1. Namirembe Parents' School — published contact details; multiple campus information is a potential area to review.
-2. Kampala City Grammar School — published contact details; review parent information and enquiry path before suggesting work.
-3. Amden Limited — Kampala construction company with public website/contact details; review project presentation and enquiry path.
-4. Rigor Phased Builders Ltd — public website and contact details; review how its phased-building offer and next-step enquiry are communicated.
+1. Namirembe Parents' School ΓÇö published contact details; multiple campus information is a potential area to review.
+2. Kampala City Grammar School ΓÇö published contact details; review parent information and enquiry path before suggesting work.
+3. Amden Limited ΓÇö Kampala construction company with public website/contact details; review project presentation and enquiry path.
+4. Rigor Phased Builders Ltd ΓÇö public website and contact details; review how its phased-building offer and next-step enquiry are communicated.
 
 Other researched prospects remain in the Excel tracker. Public contact information was obtained from published business websites and directory/search results. Verify current recipients and channels before use.
 
@@ -89,7 +89,7 @@ Other researched prospects remain in the Excel tracker. Public contact informati
 - No paying clients have been verified and no revenue has been recorded.
 - Initial offer prices remain unvalidated test prices.
 
-## Latest verified checkpoint — 2026-11-27
+## Latest verified checkpoint ΓÇö 2026-11-27
 
 - Local Excel tracker created, opened and populated with 18 prospects.
 - Initial service packages, proposal template, general outreach drafts, four personalized drafts and delivery checklist created.
@@ -98,21 +98,21 @@ Other researched prospects remain in the Excel tracker. Public contact informati
 - Latest verified commit `560702b` (`sales: add prospect follow-up plan and tracker update`) and the earlier outreach commit were pushed successfully to GitHub `origin/main`; working tree was clean at the last check.
 
 
-## Outreach sent — 2026-11-27
+## Outreach sent ΓÇö 2026-11-27
 
 Four individually addressed introductory emails were sent from the connected Gmail account after owner approval:
 
-- Namirembe Parents' School — info@namirembeparents.co.ug — subject: A short website review for Namirembe Parents' School — Gmail message ID: 1a21ea74c304f3b4.
-- Kampala City Grammar School — kampalacitygrammar@outlook.com — subject: Website information and parent enquiries — Gmail message ID: 1a21ea756d31aec6.
-- Amden Limited — amdenlimited@gmail.com — subject: A short website review for Amden Limited — Gmail message ID: 1a21ea75f2a7ca39.
-- Rigor Phased Builders Ltd — rigorbuilders@gmail.com — subject: Helping potential clients understand your phased building offer — Gmail message ID: 1a21ea767f81171a.
+- Namirembe Parents' School ΓÇö info@namirembeparents.co.ug ΓÇö subject: A short website review for Namirembe Parents' School ΓÇö Gmail message ID: 1a21ea74c304f3b4.
+- Kampala City Grammar School ΓÇö kampalacitygrammar@outlook.com ΓÇö subject: Website information and parent enquiries ΓÇö Gmail message ID: 1a21ea756d31aec6.
+- Amden Limited ΓÇö amdenlimited@gmail.com ΓÇö subject: A short website review for Amden Limited ΓÇö Gmail message ID: 1a21ea75f2a7ca39.
+- Rigor Phased Builders Ltd ΓÇö rigorbuilders@gmail.com ΓÇö subject: Helping potential clients understand your phased building offer ΓÇö Gmail message ID: 1a21ea767f81171a.
 
 These were permission-based introductions offering a no-charge, no-obligation short review; they did not claim any verified website defects or promise business outcomes. Gmail accepted all four send requests. Inbox delivery/read status and recipient responses are not yet verified. Do not send follow-ups until an appropriate interval has passed and replies are checked.
 
 **Tracker update pending:** The workbook is currently open and locked by Excel, so the file editor could not write status/date cells. Update the four prospect rows to Email Sent with first contact date 2026-11-27 using the already-open Excel instance.
 
 
-## 2026-11-27 — Third prospect batch prepared
+## 2026-11-27 ΓÇö Third prospect batch prepared
 
 - Researched the four remaining school prospects already in the 18-prospect pipeline: Kampala Academy, King Fahad Islamic Schools, Kings Nursery & Primary Schools, and Greenhill Academy.
 - Prepared personalized, permission-based email drafts in `sales/third-batch-personalized-drafts.md`.
@@ -122,21 +122,21 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - Next action: continue qualifying new prospects and improving sales materials; seek explicit approval before sending either the second or third batch.
 
 
-## 2026-11-27 — First-response delivery aid
+## 2026-11-27 ΓÇö First-response delivery aid
 
 - Added `operations/website-mini-audit-template.md` for use only when a prospect agrees to receive a review.
 - The template limits free work to three evidence-based observations, with a clear boundary between a no-cost mini-review and paid implementation.
 - Any paid work must have written scope, deliverables, exclusions, timeline, revision limit, and 50% deposit agreed before starting. Client-funded domain, hosting, and third-party costs remain separate.
 
 
-## 2026-11-27 — Second outreach batch sent
+## 2026-11-27 ΓÇö Second outreach batch sent
 
 - Owner explicitly approved sending the second batch.
 - Sent four personalized, permission-based emails:
-  - British School of Kampala — info@bskampala.com
-  - Bilal School — headteacher@bilalschool.org
-  - Ubebe Schools — info@ubebeschools.com
-  - Yudesi Schools — info@yudesischools.ug
+  - British School of Kampala ΓÇö info@bskampala.com
+  - Bilal School ΓÇö headteacher@bilalschool.org
+  - Ubebe Schools ΓÇö info@ubebeschools.com
+  - Yudesi Schools ΓÇö info@yudesischools.ug
 - All four messages were verified in Gmail Sent with the intended recipient and subject. This confirms sending, not final delivery, reading, or a reply.
 - The live Excel Prospects sheet was updated for P-001, P-003, P-005 and P-006 to `Email Sent`, first contact date 2026-11-27, and follow-up date 2026-12-01.
 - Saved local tracker version: `operations/versions/Agency_Business_Tracker_2026-11-27-v4.xlsx`. The working tracker was saved in place. Live customer/financial workbook remains excluded from public Git.
@@ -145,7 +145,7 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - No client, sale, or revenue is confirmed yet.
 
 
-## 2026-11-27 — Prospecting strategy reset
+## 2026-11-27 ΓÇö Prospecting strategy reset
 - Owner challenged the relevance of emailing businesses that already have websites. Strategy corrected: do not treat website ownership as a prospect qualification or assume a defect.
 - Paused the existing website-review-first approach for future prospecting. Existing outreach records remain intact; no further outreach or follow-up is authorized without explicit approval.
 - Researched preliminary small-business candidates from the Rotary-O public business directory. Several listings state "Website: Not provided"; this is a directory field, not proof that the business has no website elsewhere.
@@ -155,7 +155,7 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - Next: verify current web/social presence and actual needs, discard weak leads, prepare personalized drafts, and seek explicit owner approval before any sending.
 
 
-## 2026-11-27 — Prospect verification, second pass
+## 2026-11-27 ΓÇö Prospect verification, second pass
 - Rechecked the Rotary-O directory and event-services marketplace profiles instead of assuming that "Website: Not provided" means no digital presence.
 - Confirmed Aura Ushering Services is listed in Kampala with public directory contact 0768611036 / auraushering@gmail.com. Its Venstela profile has a quote/contact route and a UGX 500,000 starting price, but currently displays no portfolio images and no reviews. This is a possible portfolio-page opportunity only if the owner wants an asset outside the marketplace.
 - Confirmed Mima Events and Corporate Ushers has a Venstela profile with a detailed service description and Contact/Get Quote actions, but no portfolio images or Venstela reviews shown. A Google business result lists Numak Tower, William Street, Kampala and +256 756 131049, with 5.0 from 6 reviews. This is a possible branded portfolio-page opportunity, not evidence of no online presence.
@@ -165,7 +165,7 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - **Nothing was sent.** These drafts require explicit owner approval. No client or revenue is confirmed.
 
 
-## 2026-11-28 — Prospect research and inbox check
+## 2026-11-28 ΓÇö Prospect research and inbox check
 - Confirmed the remote workstation is online and resumed operations without requiring a further user prompt.
 - Checked recent Gmail inbox activity. No prospect/customer reply was identified.
 - Confirmed the Amden Limited campaign email permanently failed with 550 5.1.1 (address not found). No resend planned without an independently verified address.
@@ -175,7 +175,7 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - No external messages were sent, no prospect has been contacted from this new research, and no client or revenue is confirmed.
 - Next operational step: verify active contact channels and real needs for the strongest candidates, then prepare only a few personalized enquiries. Sending still requires explicit owner approval.
 
-## 2026-11-28 — Further prospect qualification
+## 2026-11-28 ΓÇö Further prospect qualification
 - Continued searching Kampala event providers and reviewed their public web presence rather than treating absence from search as a defect.
 - Added Whista Inc as a low-to-medium candidate: its public profile lists several distinct business lines and a phone contact, but mixes business and personal text and its pinned post describes only some services. A unified services hub could be tested with the owner, subject to confirming current offers. No message sent.
 - Kept Dawn Agency, Ayra Ushers and Deluxe Ushering Agency on hold because current digital gaps or contact ownership could not be established reliably.
@@ -183,7 +183,7 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - Updated sales/prospect-qualification-update-2026-11-28.md with the evidence, links, caveats and shortlist.
 - No external messages sent; no new client or revenue confirmed.
 
-## 2026-11-28 — Prospecting beyond event companies
+## 2026-11-28 ΓÇö Prospecting beyond event companies
 - Checked Kampala photographers, caterers, furniture makers, salons, phone repairers, cleaning providers and mobile car-wash businesses against public listings and active websites.
 - Excluded businesses with established digital journeys, including SAS Best Foods, Rosewood Furniture, Table Affairs, RideClean, Tinya Mobile Cleaners, Rocket Car Wash and Zabbucare. Their current online presence already covers core service/product information and enquiry or booking routes.
 - Other local businesses surfaced, but this pass did not establish both a specific commercial gap and a reliable owner contact. No new prospect was promoted to the qualified shortlist; avoiding weak leads is preferable to increasing volume.
@@ -194,7 +194,7 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 
 ---
 
-# Strategic decision — Digital product storefront (2026-11-28)
+# Strategic decision ΓÇö Digital product storefront (2026-11-28)
 
 **Decision:** The business priority is now a global digital-products storefront selling downloadable spreadsheet and productivity templates. This replaces the earlier plan to build a client-service agency as the primary growth model. Do not delete historical agency records or abandon existing conversations without review; preserve any active client commitments separately.
 
@@ -240,7 +240,7 @@ Sell practical downloadable spreadsheet templates through Payhip, using Flutterw
 - [ ] Copy product bundle into the local project workspace.
 - [ ] Open and manually test workbook in Excel; check formula recalculation, dropdowns and chart.
 - [ ] Confirm the owner's existing payment provider and KYC status; do not create a duplicate payment account.
-- [ ] Create/verify Payhip store and confirm Flutterwave is selectable for Uganda in Account Settings → Payment Details.
+- [ ] Create/verify Payhip store and confirm Flutterwave is selectable for Uganda in Account Settings ΓåÆ Payment Details.
 - [ ] Confirm store currency matches the connected Flutterwave account currency.
 - [ ] Complete any required merchant verification and verify payout destination.
 - [ ] Run a real low-value test purchase/refund only after owner approval; verify settlement reaches the owner's account.
@@ -261,3 +261,17 @@ Remote Desktop Commander last reported the owner's computer `DESKTOP-BBLPV4` as 
 - Do not promise automatic customer acquisition; distribution and sales conversion require ongoing testing.
 - Owner approval required for financial account changes, payments, refunds, contracts and sensitive customer-data handling.
 - Maintain a `current report.md` checkpoint and commit meaningful changes.
+
+## 2026-11-28 — Local product build and Excel QA completed
+
+- Confirmed the owner workstation `DESKTOP-BBLPV4L` was online and resumed the local workspace.
+- Preserved the existing agency prospecting history and records. No legacy prospect outreach was resumed.
+- Built the first product locally at `products/small-business-finance-tracker/Small_Business_Finance_Tracker.xlsx`.
+- Product workbook contains five sheets: START HERE, Dashboard, Transactions, Monthly Summary and Lists.
+- Fixed the category dropdown range: `Transactions!D2:D501` now uses `CategoryOptions` mapped to `Lists!A2:A15`. Payment dropdown uses `PaymentOptions` mapped to `Lists!B2:B6`.
+- Tested both validation formulas in Microsoft Excel. Temporary test transactions (income 150,000; expenses 50,000) produced dashboard profit 100,000 and matching November summary totals. Test rows were cleared and the workbook saved.
+- Created `Quick_Start_Guide.pdf`, `PRODUCT_README.md` and `PRODUCT_LISTING_DRAFT.md`.
+- Packaged the four buyer-facing deliverables into `products/Small_Business_Finance_Tracker_v1.0.1.zip`.
+- Product workbook, PDF and ZIP are excluded from Git because this is intended to be a paid download. Non-sensitive source script and product documentation are versioned.
+- Storefront is not yet live. Payment account/KYC, store currency, checkout, payout and final brand name remain unverified. No sale or revenue is claimed.
+- Next: reconcile the latest GitHub documentation, check Payhip/Flutterwave settings, research brand availability, prepare genuine screenshots and complete the launch gate before publishing.
