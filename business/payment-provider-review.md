@@ -6,12 +6,13 @@
 
 ## Findings
 
-### Payhip + Flutterwave
+### Payhip + Flutterwave — currency mismatch is a blocker unless the account supports another currency
 - Payhip supports Flutterwave for Uganda and lists Mobile Money Uganda and major cards.
 - Payhip explicitly requires the Payhip store currency to match the Flutterwave account currency.
-- Do not assume this works until the existing Flutterwave account's currency and Payhip's selectable currencies are checked in the actual dashboard. The Payhip currency list may not offer UGX; this is a launch blocker until confirmed.
+- Payhip's official supported currency list does **not** include UGX. It includes USD, GHS, KES, NGN and other currencies.
+- Therefore, a Flutterwave account that can only transact in UGX cannot be connected to Payhip. If the owner's Flutterwave account supports a matching Payhip currency (for example USD), confirm that inside the account before proceeding.
 - Payhip Free has no monthly charge but charges a 5% platform fee, in addition to Flutterwave processing fees.
-- Sources: https://help.payhip.com/article/367-connect-your-flutterwave-account and https://www.payhip.com/pricing
+- Sources: https://help.payhip.com/article/367-connect-your-flutterwave-account, https://help.payhip.com/article/234-store-language-and-currency and https://www.payhip.com/pricing
 
 ### PayPal / Gumroad
 - PayPal Uganda's help page says some country accounts can send but cannot receive payments. Do not use PayPal as the Uganda seller payout route unless the actual account dashboard explicitly confirms receiving is enabled.
@@ -45,7 +46,6 @@
 
 ## Current decision
 1. First identify the payment provider the owner already set up.
-2. If it is Flutterwave, inspect its currency and Payhip compatibility. If the currency matches, test the integration; if not, evaluate a custom Flutterwave checkout with secure automated delivery and review tax responsibilities.
+2. If it is Flutterwave, inspect the actual account currency. If it is UGX-only, Payhip cannot match it; evaluate a custom Flutterwave checkout with secure automated delivery and review tax responsibilities.
 3. If there is no working existing provider, test Paddle seller eligibility for this exact workbook and verify that the owner's bank can receive USD SWIFT wires before building around it.
 4. Do not create a store or advertise a live checkout until payout and product approval are confirmed.
-
