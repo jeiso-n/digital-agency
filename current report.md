@@ -190,3 +190,74 @@ These were permission-based introductions offering a no-charge, no-obligation sh
 - Existing four candidates (Aura, Mima, Lush256 and Whista) remain NOT CONTACTED and require separate explicit approval before outreach.
 - No messages sent, no client or revenue confirmed, and no spending incurred.
 - Detailed evidence and links recorded in `sales/prospect-qualification-update-2026-11-28.md`.
+
+
+---
+
+# Strategic decision — Digital product storefront (2026-11-28)
+
+**Decision:** The business priority is now a global digital-products storefront selling downloadable spreadsheet and productivity templates. This replaces the earlier plan to build a client-service agency as the primary growth model. Do not delete historical agency records or abandon existing conversations without review; preserve any active client commitments separately.
+
+## Pinned business model
+
+Sell practical downloadable spreadsheet templates through Payhip, using Flutterwave as the intended payment processor for a Uganda-based seller, subject to the owner's account verification and successful checkout test.
+
+**First product:** Small Business Finance Tracker (Excel workbook).
+
+**First product contents:**
+- Excel workbook with START HERE, Dashboard, Transactions, Monthly Summary and Lists sheets.
+- Income/expense entry, dropdowns, dashboard totals, profit margin and monthly chart.
+- Quick-start PDF and product README.
+- No fabricated financial data.
+
+**Initial product bundle created in ChatGPT workspace:** `Small_Business_Finance_Tracker_Product_Bundle.zip`. Separate workbook: `Small_Business_Finance_Tracker.xlsx`. These files still need to be copied into the local project folder and inspected in desktop Excel before publication.
+
+## Why this model
+
+- Existing creator businesses validate demand for spreadsheet and productivity templates; revenue reports are founder-reported and are not a forecast.
+- Payhip offers a free plan with a 5% platform transaction fee.
+- Payhip's Flutterwave integration documentation explicitly lists Uganda and Mobile Money Uganda.
+- Flutterwave's Uganda pricing currently lists 3% for local mobile-money collections and 4.8% for card transactions, excluding applicable taxes and transfer charges.
+- Payment onboarding and the live checkout/payout route must be verified before selling. Do not claim payment readiness until a successful test transaction and settlement are confirmed.
+
+## Existing owner infrastructure to reuse
+
+- Local project folder: `D:\Projects\digital-agency`
+- GitHub repository: `jeiso-n/digital-agency` (public, admin access; default branch `main`)
+- Business email: `jeisonmuganzi255@gmail.com`
+- Netlify account: owner-confirmed available for deployment
+- Google Sheet: owner-confirmed created; Google Drive connector is unavailable, and an Excel operations tracker exists locally at `D:\Projects\digital-agency\operations\Agency_Business_Tracker.xlsx`
+- Owner previously marked payment method setup complete, but the provider and verification status are not confirmed in this report.
+
+## Current execution status
+
+- [x] Pin digital-products storefront as the primary business.
+- [x] Create first Excel finance-tracker product.
+- [x] Create buyer quick-start PDF and bundle ZIP.
+- [x] Verify workbook structure, formulas, transaction table and three dropdown validations programmatically.
+- [x] Confirm official Payhip documentation lists Flutterwave support for Uganda.
+- [x] Confirm official Flutterwave Uganda pricing page and onboarding requirements.
+- [ ] Copy product bundle into the local project workspace.
+- [ ] Open and manually test workbook in Excel; check formula recalculation, dropdowns and chart.
+- [ ] Confirm the owner's existing payment provider and KYC status; do not create a duplicate payment account.
+- [ ] Create/verify Payhip store and confirm Flutterwave is selectable for Uganda in Account Settings → Payment Details.
+- [ ] Confirm store currency matches the connected Flutterwave account currency.
+- [ ] Complete any required merchant verification and verify payout destination.
+- [ ] Run a real low-value test purchase/refund only after owner approval; verify settlement reaches the owner's account.
+- [ ] Finalize brand name only after checking domain and business-name availability.
+- [ ] Publish the first product with clear screenshots, description, terms and support contact.
+- [ ] Build free traffic channels and measure views, clicks, checkout starts, sales and refunds.
+- [ ] Add the next products only after the first product is tested and the storefront/payment path works.
+
+## Blocking environment issue
+
+Remote Desktop Commander last reported the owner's computer `DESKTOP-BBLPV4` as offline (last seen approximately 13 hours before this update). Therefore this session cannot yet copy files into `D:\Projects\digital-agency`, inspect the existing local payment setup, or run Excel/desktop browser tests. The GitHub repository remains accessible, so this report and launch documentation are being maintained there.
+
+## Non-negotiable operating rules
+
+- Zero paid subscriptions, ads, domains, hosting or AI API spend before revenue.
+- Never use false testimonials, invented revenue claims, copyrighted templates, or unlicensed assets.
+- No business launch until payment verification and payout route are confirmed.
+- Do not promise automatic customer acquisition; distribution and sales conversion require ongoing testing.
+- Owner approval required for financial account changes, payments, refunds, contracts and sensitive customer-data handling.
+- Maintain a `current report.md` checkpoint and commit meaningful changes.
